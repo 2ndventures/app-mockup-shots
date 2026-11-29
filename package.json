@@ -1,0 +1,29 @@
+{
+  "name": "app-mockup-shots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns homepage designs stored in Airtable into images, builds a before/after email image, hosts it, and logs opens and clicks back to Airtable.",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@sentry/node": "^11.20.0",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "playwright": "1.63.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
